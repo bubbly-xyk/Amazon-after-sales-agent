@@ -59,6 +59,28 @@ Optional fields:
 4. Send low/normal-risk drafts after a quick compliance check.
 5. Escalate safety flags such as smoke, fire, sparks, swelling, melting, or overheating.
 
+
+## Seller Central auto-reply path
+
+For real store-backend automation, use the conservative flow documented in `docs/amazon_backend_auto_reply.md`: ingest buyer messages from notification email/helpdesk/export, generate drafts with this agent, gate every draft with `AutoReplySettings`, and only send safe low/normal cases through an approved transport such as SP-API Messaging when Amazon returns an eligible message action.
+
+Generate send plans without sending:
+
+```bash
+python -m after_sales_agent.cli data/sample_messages.csv \
+  -o data/agent_responses.json \
+  --send-plan-output data/send_plans.json
+```
+
+Enable conservative auto-send decisions for safe cases:
+
+```bash
+python -m after_sales_agent.cli data/sample_messages.csv \
+  -o data/agent_responses.json \
+  --auto-send \
+  --send-plan-output data/send_plans.json
+```
+
 ## Compliance notes
 
 - Drafts do not ask for reviews, incentives, or off-platform contact.
