@@ -1,0 +1,19 @@
+[project]
+name = "amazon-after-sales-agent"
+version = "0.1.0"
+description = "After-sales assistant for Amazon US golf cart energy storage battery messages"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.0.0"]
+
+[project.scripts]
+after-sales-agent = "after_sales_agent.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

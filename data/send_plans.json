@@ -1,0 +1,29 @@
+[
+  {
+    "message_id": "m-1001",
+    "order_id": "113-1234567-1234567",
+    "mode": "auto_send",
+    "reason": "All auto-reply gates passed.",
+    "draft_reply": "Hi John,\n\nThank you for contacting us.\n\nWe found this case is related to order 113-1234567-1234567.\n\nWe are sorry the charging process is not working as expected. Please confirm the charger model, the charger indicator light status, the battery display voltage, and whether the charger output voltage matches the battery system. If you have a multimeter, please share the measured battery voltage.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "marketplace_id": "ATVPDKIKX0DER",
+    "recommended_transport": "SP-API Messaging when an eligible message action is available; otherwise helpdesk/Seller Central manual review."
+  },
+  {
+    "message_id": "m-1002",
+    "order_id": "113-7654321-7654321",
+    "mode": "human_review",
+    "reason": "priority urgent requires human review; intent possible_defect is blocked from auto-send; safety flags detected; classifier marked case for human review",
+    "draft_reply": "Hi Sarah,\n\nThank you for contacting us.\n\nWe found this case is related to order 113-7654321-7654321.\n\nWe are sorry for the trouble and will help troubleshoot this as a priority. Please stop using the battery if you notice abnormal heat, smell, smoke, swelling, sparks, or damaged cables. Send photos or a short video of the issue, the display voltage, charger indicator, wiring, and the order ID so we can review the best solution.\n\nImportant safety note: please do not continue using or charging the battery until we review the photos/videos and confirm the next step.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "marketplace_id": "ATVPDKIKX0DER",
+    "recommended_transport": "SP-API Messaging when an eligible message action is available; otherwise helpdesk/Seller Central manual review."
+  },
+  {
+    "message_id": "m-1003",
+    "order_id": null,
+    "mode": "blocked",
+    "reason": "missing Amazon order ID",
+    "draft_reply": "Hi Mike,\n\nThank you for contacting us.\n\nWe can help confirm compatibility. Please share your golf cart brand, year, system voltage, motor type if known, and the space available for the battery. For lithium battery conversions, it is also important to confirm the charger voltage and whether your cart has any high-current accessories.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "marketplace_id": "ATVPDKIKX0DER",
+    "recommended_transport": "SP-API Messaging when an eligible message action is available; otherwise helpdesk/Seller Central manual review."
+  }
+]

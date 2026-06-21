@@ -1,0 +1,4 @@
+message_id,buyer_name,marketplace,subject,body,order_id,asin,sku,battery_model,purchase_date
+m-1001,John,Amazon.com,Charger light stays red,"My 48V golf cart battery won't charge and the charger light stays red. What should I check?",113-1234567-1234567,B0EXAMPLE,GC-48V-100AH,48V 100Ah LiFePO4,2026-05-28
+m-1002,Sarah,Amazon.com,Battery got hot,"The battery got hot and I smelled smoke after driving uphill. I need help now.",113-7654321-7654321,B0EXAMPLE,GC-48V-100AH,48V 100Ah LiFePO4,2026-05-22
+m-1003,Mike,Amazon.com,Will this fit my Club Car?,"I have a 2017 Club Car Precedent. Is your 48V lithium battery compatible?",,,,,

@@ -1,0 +1,83 @@
+[
+  {
+    "message_id": "m-1001",
+    "classification": {
+      "intent": "charging_or_charger_issue",
+      "priority": "normal",
+      "confidence": 0.96,
+      "matched_signals": [
+        "charge",
+        "charger",
+        "won't charge"
+      ],
+      "needs_human_review": false,
+      "safety_flags": []
+    },
+    "draft_reply": "Hi John,\n\nThank you for contacting us.\n\nWe found this case is related to order 113-1234567-1234567.\n\nWe are sorry the charging process is not working as expected. Please confirm the charger model, the charger indicator light status, the battery display voltage, and whether the charger output voltage matches the battery system. If you have a multimeter, please share the measured battery voltage.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "internal_note": "Intent=charging_or_charger_issue; priority=normal; confidence=0.96; signals=charge, charger, won't charge.",
+    "recommended_actions": [
+      "Send draft response after quick review",
+      "Request diagnostic information",
+      "Follow up within one business day if no response"
+    ],
+    "missing_information": [
+      "charger model",
+      "indicator light status",
+      "battery voltage"
+    ]
+  },
+  {
+    "message_id": "m-1002",
+    "classification": {
+      "intent": "possible_defect",
+      "priority": "urgent",
+      "confidence": 0.8,
+      "matched_signals": [
+        "smoke",
+        "hot"
+      ],
+      "needs_human_review": true,
+      "safety_flags": [
+        "smoke"
+      ]
+    },
+    "draft_reply": "Hi Sarah,\n\nThank you for contacting us.\n\nWe found this case is related to order 113-7654321-7654321.\n\nWe are sorry for the trouble and will help troubleshoot this as a priority. Please stop using the battery if you notice abnormal heat, smell, smoke, swelling, sparks, or damaged cables. Send photos or a short video of the issue, the display voltage, charger indicator, wiring, and the order ID so we can review the best solution.\n\nImportant safety note: please do not continue using or charging the battery until we review the photos/videos and confirm the next step.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "internal_note": "Intent=possible_defect; priority=urgent; confidence=0.8; signals=smoke, hot. Safety flags detected: smoke. Human review required before sending.",
+    "recommended_actions": [
+      "Escalate to senior support immediately",
+      "Ask customer to stop using product until safety review is complete",
+      "Create warranty/safety case in CRM"
+    ],
+    "missing_information": [
+      "photos/video",
+      "voltage reading"
+    ]
+  },
+  {
+    "message_id": "m-1003",
+    "classification": {
+      "intent": "compatibility",
+      "priority": "low",
+      "confidence": 0.98,
+      "matched_signals": [
+        "compatible",
+        "club car",
+        "48v",
+        "fit"
+      ],
+      "needs_human_review": false,
+      "safety_flags": []
+    },
+    "draft_reply": "Hi Mike,\n\nThank you for contacting us.\n\nWe can help confirm compatibility. Please share your golf cart brand, year, system voltage, motor type if known, and the space available for the battery. For lithium battery conversions, it is also important to confirm the charger voltage and whether your cart has any high-current accessories.\n\nPlease reply in this Amazon message thread so we can keep assisting you promptly.\n\nBest regards,\nCustomer Support Team",
+    "internal_note": "Intent=compatibility; priority=low; confidence=0.98; signals=compatible, club car, 48v, fit.",
+    "recommended_actions": [
+      "Send informational response",
+      "Tag case for FAQ improvement"
+    ],
+    "missing_information": [
+      "cart brand/year",
+      "system voltage",
+      "battery bay dimensions"
+    ]
+  }
+]
